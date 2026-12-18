@@ -1,0 +1,37 @@
+name: "🔧 Compatibility Issue"
+description: "Report conflicts with other mods"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping improve Re-Enchanted! Please search existing issues before submitting."
+  - type: input
+    id: versions
+    attributes:
+      label: "Minecraft, Fabric and Re-Enchanted versions"
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: "Other mods and their versions"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Describe the conflict"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Relevant logs (remove private information)"
+    validations:
+      required: false
