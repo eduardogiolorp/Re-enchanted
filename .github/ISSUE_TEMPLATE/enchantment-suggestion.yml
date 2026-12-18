@@ -1,6 +1,6 @@
 name: "✨ Enchantment Suggestion"
 description: "Propose an enchantment and equipment interaction"
-labels: ["enhancement"]
+labels: ["enchantment","enhancement"]
 body:
   - type: markdown
     attributes:
