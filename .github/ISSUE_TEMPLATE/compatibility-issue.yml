@@ -1,6 +1,6 @@
 name: "🔧 Compatibility Issue"
 description: "Report conflicts with other mods"
-labels: ["bug"]
+labels: ["compatibility","bug"]
 body:
   - type: markdown
     attributes:
