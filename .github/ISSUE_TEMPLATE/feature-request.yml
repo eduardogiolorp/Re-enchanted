@@ -1,0 +1,25 @@
+name: "💡 Feature Request"
+description: "Suggest a new feature or improvement"
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping improve Re-Enchanted! Please search existing issues before submitting."
+  - type: textarea
+    id: idea
+    attributes:
+      label: "Describe your idea"
+    validations:
+      required: true
+  - type: textarea
+    id: benefit
+    attributes:
+      label: "How would it improve gameplay?"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "Additional context or examples"
+    validations:
+      required: false
