@@ -1,0 +1,37 @@
+name: "✨ Enchantment Suggestion"
+description: "Propose an enchantment and equipment interaction"
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping improve Re-Enchanted! Please search existing issues before submitting."
+  - type: input
+    id: enchantment
+    attributes:
+      label: "Enchantment name"
+    validations:
+      required: true
+  - type: input
+    id: equipment
+    attributes:
+      label: "Equipment type"
+    validations:
+      required: true
+  - type: textarea
+    id: ability
+    attributes:
+      label: "Ability and activation method"
+    validations:
+      required: true
+  - type: textarea
+    id: balance
+    attributes:
+      label: "Cooldown, limitations and balance ideas"
+    validations:
+      required: true
+  - type: textarea
+    id: visuals
+    attributes:
+      label: "Visual and sound ideas"
+    validations:
+      required: false
