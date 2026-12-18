@@ -1,0 +1,37 @@
+name: "🐛 Bug Report"
+description: "Report a problem with Re-Enchanted"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping improve Re-Enchanted! Please search existing issues before submitting."
+  - type: input
+    id: versions
+    attributes:
+      label: "Minecraft, mod and Fabric versions"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What happened?"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected behavior"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Relevant logs or screenshots (remove private information)"
+    validations:
+      required: false
