@@ -1,0 +1,31 @@
+name: "⚖️ Balance Feedback"
+description: "Suggest buffs, nerfs or gameplay adjustments"
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping improve Re-Enchanted! Please search existing issues before submitting."
+  - type: input
+    id: version
+    attributes:
+      label: "Mod version"
+    validations:
+      required: true
+  - type: input
+    id: interaction
+    attributes:
+      label: "Enchantment and equipment"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Current behavior and balance concern"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposed adjustment and reasoning"
+    validations:
+      required: true
