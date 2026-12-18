@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "reenchanted",
+  "version": "${version}",
+  "name": "Re-Enchanted",
+  "description": "Roleta animada e novas combinações de encantamentos vanilla para qualquer item.",
+  "mixins": ["reenchanted.mixins.json"],
+  "environment": "*",
+  "entrypoints": { "main": ["dev.reenchanted.ReEnchanted"], "client": ["dev.reenchanted.ClientControls"] },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": ">=0.141.3"
+  }
+}

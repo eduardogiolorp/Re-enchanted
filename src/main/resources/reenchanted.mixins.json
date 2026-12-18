@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.reenchanted.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["DamageMixin", "FoodMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
