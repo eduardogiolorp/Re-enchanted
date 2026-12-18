@@ -1,6 +1,6 @@
 name: "⚖️ Balance Feedback"
 description: "Suggest buffs, nerfs or gameplay adjustments"
-labels: ["enhancement"]
+labels: ["balance"]
 body:
   - type: markdown
     attributes:
