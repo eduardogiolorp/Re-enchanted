@@ -7,9 +7,11 @@
 *Rediscover Minecraft's enchantments. Rewrite the rules of your equipment.*
 
 ![Status](https://img.shields.io/badge/Development-Alpha-9b59d0?style=for-the-badge)
-![Minecraft](https://img.shields.io/badge/Minecraft-Java_Edition-7046a0?style=for-the-badge)
+![Minecraft](https://img.shields.io/badge/Minecraft-1.21.11-7046a0?style=for-the-badge)
+![Fabric](https://img.shields.io/badge/Loader-Fabric-8957E5?style=for-the-badge)
+[![Build & Test](https://github.com/eduardogiolorp/Re-enchanted/actions/workflows/build.yml/badge.svg)](https://github.com/eduardogiolorp/Re-enchanted/actions/workflows/build.yml)
 
-[Report a bug](../../issues/new) · [Suggest an enchantment](../../issues/new) · [Releases](../../releases)
+[Report a bug](../../issues/new/choose) · [Suggest an enchantment](../../issues/new/choose) · [Releases](../../releases)
 
 </div>
 
